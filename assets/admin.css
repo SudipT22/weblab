@@ -1,0 +1,243 @@
+/* -----------------------------
+   General Admin Panel Styles
+----------------------------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+}
+
+/* -----------------------------
+   Navbar
+----------------------------- */
+.navbar {
+    width: 100%;
+    background: #2c3e50;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    color: #ecf0f1;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #f39c12;
+}
+
+/* -----------------------------
+   Dashboard Cards / Stats
+----------------------------- */
+.card {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: inline-block;
+    margin: 1rem 1rem 2rem 0;
+    min-width: 220px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    margin: 0 0 0.5rem 0;
+    color: #2c3e50;
+}
+
+.card p {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* -----------------------------
+   Tables
+----------------------------- */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    margin-bottom: 2rem;
+}
+
+.admin-table th, .admin-table td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.admin-table th {
+    background: #34495e;
+    color: #ecf0f1;
+    font-weight: 600;
+}
+
+.admin-table tbody tr:hover {
+    background: #f1f1f1;
+}
+
+/* Status Badges */
+.badge {
+    padding: 5px 10px;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+
+.badge.ordered { background: #f39c12; }
+.badge.inprogress { background: #3498db; }
+.badge.completed { background: #2ecc71; }
+
+/* -----------------------------
+   Buttons
+----------------------------- */
+.btn {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #2980b9, #3498db);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.btn:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.btn.delete {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+.btn.delete:hover {
+    background: linear-gradient(135deg, #c0392b, #e74c3c);
+}
+
+/* -----------------------------
+   Forms
+----------------------------- */
+.admin-form {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+.admin-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+.admin-form input, .admin-form select, .admin-form textarea {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 0.95rem;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admin-form input:focus,
+.admin-form select:focus,
+.admin-form textarea:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52,152,219,0.2);
+    outline: none;
+}
+
+/* -----------------------------
+   Admin Assign / Action Buttons
+----------------------------- */
+.btn-action {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: linear-gradient(135deg, #f39c12, #f1c40f);
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.btn-action:hover {
+    background: linear-gradient(135deg, #e67e22, #f1c40f);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.btn-action:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.btn-action.disabled, 
+.admin-table tr .btn-action:disabled {
+    background: #95a5a6;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
+
+/* -----------------------------
+   Responsive
+----------------------------- */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card {
+        min-width: 100%;
+        margin: 1rem 0;
+    }
+
+    .admin-table th, .admin-table td {
+        font-size: 0.85rem;
+        padding: 10px;
+    }
+}

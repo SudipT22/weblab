@@ -1,0 +1,71 @@
+/* Status Table Styling */
+.status-container {
+    max-width: 900px;
+    margin: 2rem auto;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.status-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.status-table th, .status-table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.status-table th {
+    background-color: #f8f8f8;
+}
+
+/* Status Badges */
+.badge {
+    padding: 5px 10px;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+
+.badge.ordered { background: #f39c12; }
+.badge.inprogress { background: #3498db; }
+.badge.completed { background: #2ecc71; }
+
+/* Action Button - Mark Completed */
+.btn-action {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: linear-gradient(135deg, #f39c12, #f1c40f);
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.btn-action:hover {
+    background: linear-gradient(135deg, #e67e22, #f1c40f);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.btn-action:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Disabled / Already Completed */
+.btn-action.disabled, 
+.status-table tr .btn-action:disabled {
+    background: #95a5a6;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
